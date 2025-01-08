@@ -6,7 +6,7 @@ Objectron is an advanced Python object transformation system that enables dynami
 
 ## Quick Navigation
 - [Installation](Installation)
-- [Getting Started](Getting-Started)
+- [Getting Started](wiki/Getting‐Started)
 - [Core Concepts](Core-Concepts)
 - [Advanced Usage](Advanced-Usage)
 - [API Reference](API-Reference)
