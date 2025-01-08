@@ -5,12 +5,12 @@
 Objectron is an advanced Python object transformation system that enables dynamic monitoring, attribute tracking, and deep reference management through a powerful proxy-based architecture.
 
 ## Quick Navigation
-- [Installation](Installation.md)
-- [Getting Started](Getting-Started.md)
-- [Core Concepts](Core-Concepts.md)
-- [Advanced Usage](Advanced-Usage.md)
-- [API Reference](API-Reference.md)
-- [Examples](Examples.md)
+- [Installation](Installation)
+- [Getting Started](Getting-Started)
+- [Core Concepts](Core-Concepts)
+- [Advanced Usage](Advanced-Usage)
+- [API Reference](API-Reference)
+- [Examples](Examples)
 
 ## Key Features
 - Smart Access - Transparent attribute access and path-based traversal
